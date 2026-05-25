@@ -1,0 +1,293 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ================= GLOBAL PAGE BACKGROUND (ALL PAGES) ================= */
+body {
+    color: #333;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.25)
+        ),
+        url("Study.jpeg") no-repeat center center fixed;
+
+    background-size: cover;
+}
+
+/* ================= LAYOUT ================= */
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+    width: 260px;
+    min-width: 260px;
+    min-height: 100vh;
+    padding: 30px 20px;
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            rgba(88, 86, 214, 0.85),
+            rgba(88, 86, 214, 0.85)
+        ),
+        url("Study.jpeg") no-repeat center center;
+
+    background-size: cover;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    color: #ffffff;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 14px;
+}
+
+.sidebar ul li a {
+    display: block;
+    padding: 16px 20px;
+    font-size: 17px;
+    text-decoration: none;
+    color: #ffffff;
+    border-radius: 14px;
+    transition: 0.2s ease;
+    font-weight: 500;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li.active a {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* LOGOUT */
+.logout-btn {
+    display: block;
+    margin-top: 60px;
+    padding: 16px;
+    font-size: 17px;
+    text-align: center;
+    background: rgba(255, 77, 77, 0.9);
+    color: #ffffff;
+    border-radius: 16px;
+    text-decoration: none;
+}
+
+/* ================= MAIN ================= */
+.main {
+    flex: 1;
+    padding: 35px;
+}
+
+/* ================= TOP BAR ================= */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.topbar input {
+    padding: 14px;
+    width: 260px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* ================= COMMON ================= */
+.page-title {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.card-box {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 35px;
+}
+
+/* ================= DASHBOARD ================= */
+.stats {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.card {
+    flex: 1;
+    padding: 22px;
+    border-radius: 18px;
+    color: #fff;
+}
+
+.purple { background: #6c63ff; }
+.blue   { background: #5dade2; }
+.orange { background: #f5b041; }
+.green  { background: #58d68d; }
+
+.bottom {
+    display: flex;
+    gap: 20px;
+}
+
+.box {
+    flex: 1;
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 20px;
+}
+
+.center {
+    text-align: center;
+}
+
+.circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 10px solid #e6e6e6;
+    border-top: 10px solid #6c63ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto;
+    font-size: 20px;
+    font-weight: bold;
+    color: #6c63ff;
+}
+
+/* ================= PROJECT FORM ================= */
+.project-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.project-form input,
+.project-form select {
+    height: 56px;
+    font-size: 16px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+/* REMOVE BLUE OUTLINES */
+.card-box input:focus,
+.card-box select:focus,
+.card-box textarea:focus {
+    outline: none;
+    box-shadow: none;
+    border: 1px solid #ddd;
+}
+
+.project-form button {
+    grid-column: span 2;
+    height: 58px;
+    background: #6c63ff;
+    color: #fff;
+    border: none;
+    border-radius: 14px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ================= TASK LIST ================= */
+.task-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f4f6fb;
+    padding: 18px;
+    border-radius: 14px;
+    margin-bottom: 14px;
+}
+
+.meta {
+    font-size: 14px;
+    color: #666;
+}
+
+.actions a {
+    margin-left: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.complete { color: green; }
+.delete   { color: red; }
+
+/* ================= SETTINGS PAGE ONLY ================= */
+body.settings-page .card-box input {
+    width: 100%;
+    height: 70px;
+    padding: 18px 22px;
+    font-size: 20px;
+    border-radius: 16px;
+    border: 2px solid #6c63ff;
+    margin-bottom: 15px;
+}
+
+body.settings-page .card-box button {
+    width: 100%;
+    height: 44px;
+    background: #6c63ff;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+}
+
+/* ================= DARK MODE ================= */
+body.dark {
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.6),
+            rgba(0,0,0,0.6)
+        ),
+        url("Study.jpeg") no-repeat center center fixed;
+
+    background-size: cover;
+    color: #ffffff;
+}
+
+body.dark .sidebar,
+body.dark .card-box,
+body.dark .box {
+    background: #2a2a3d;
+}
+
+body.dark input,
+body.dark select {
+    background: #1e1e2f;
+    color: #ffffff;
+    border: 1px solid #555;
+}
+
+body.dark .sidebar ul li a {
+    color: #ffffff;
+}
+
+body.dark .sidebar ul li.active a {
+    background: rgba(255,255,255,0.25);
+}
